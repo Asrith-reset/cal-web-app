@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator Web Application</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell" aria-label="Calculator web application">
+    <section class="calculator" aria-label="Calculator">
+      <div class="display-panel">
+        <div class="history" id="history" aria-live="polite"></div>
+        <output class="display" id="display" aria-live="polite">0</output>
+      </div>
+
+      <div class="keypad" role="group" aria-label="Calculator buttons">
+        <button class="key utility" type="button" data-action="clear">AC</button>
+        <button class="key utility" type="button" data-action="delete">DEL</button>
+        <button class="key utility" type="button" data-action="percent">%</button>
+        <button class="key operator" type="button" data-operator="/">&divide;</button>
+
+        <button class="key" type="button" data-number="7">7</button>
+        <button class="key" type="button" data-number="8">8</button>
+        <button class="key" type="button" data-number="9">9</button>
+        <button class="key operator" type="button" data-operator="*">&times;</button>
+
+        <button class="key" type="button" data-number="4">4</button>
+        <button class="key" type="button" data-number="5">5</button>
+        <button class="key" type="button" data-number="6">6</button>
+        <button class="key operator" type="button" data-operator="-">&minus;</button>
+
+        <button class="key" type="button" data-number="1">1</button>
+        <button class="key" type="button" data-number="2">2</button>
+        <button class="key" type="button" data-number="3">3</button>
+        <button class="key operator" type="button" data-operator="+">+</button>
+
+        <button class="key" type="button" data-action="sign">&plusmn;</button>
+        <button class="key" type="button" data-number="0">0</button>
+        <button class="key" type="button" data-action="decimal">.</button>
+        <button class="key equals" type="button" data-action="equals">=</button>
+      </div>
+
+      <section class="calculation-history" aria-labelledby="history-title">
+        <div class="history-header">
+          <h2 id="history-title">History</h2>
+          <button class="history-clear" type="button" id="clearHistory">Clear</button>
+        </div>
+        <ol class="history-list" id="historyList" aria-live="polite"></ol>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
